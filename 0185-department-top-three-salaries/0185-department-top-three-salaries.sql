@@ -4,4 +4,4 @@ DENSE_RANK() over (partition by departmentId order by salary desc) as"topSalary"
 from Employee ) as temp
 join Department as d
 on temp.departmentId=d.id
-where topSalary<=3
+where temp.topSalary<=3
