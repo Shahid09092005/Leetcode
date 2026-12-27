@@ -5,9 +5,7 @@ where (product_id,change_date) in
     from Products
     where change_date<="2019-08-16"
     group by product_id)
-
-Union 
-
-select product_id,10 as price
+union 
+select product_id , 10 as "price"
 from Products
 where product_id not in (select distinct product_id from Products where change_date<="2019-08-16" )
