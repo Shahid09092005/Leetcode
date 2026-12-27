@@ -1,4 +1,6 @@
-# Write your MySQL query statement below
 select x,y,z,
-if(x<y+z and y<z+x and z<x+y ,"Yes","No") as triangle
-from Triangle 
+Case
+when z+y>x and x+z>y and x+y>z then "Yes"
+else "No"
+end as "triangle" 
+from Triangle
